@@ -14,7 +14,7 @@ In a Claude Code session:
 /plugin install rankjet@rankjet
 ```
 
-Then run `/mcp`, choose `rankjet` and sign in with your RankJet account in the browser.
+Then run `/mcp`, choose the entry named `rankjet` (listed as `plugin:rankjet:rankjet`) and sign in with your RankJet account in the browser.
 
 ## What you need
 
