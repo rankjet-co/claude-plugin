@@ -1,0 +1,15 @@
+{
+  "name": "rankjet",
+  "description": "RankJet for Claude Code: connect your AI assistant to your RankJet sites, keywords, content calendar, articles and SEO Health",
+  "owner": {
+    "name": "RankJet",
+    "url": "https://rankjet.co"
+  },
+  "plugins": [
+    {
+      "name": "rankjet",
+      "source": "./plugins/rankjet",
+      "description": "Read your RankJet sites, keywords, calendar, articles, performance and SEO Health, and take a few actions, from Claude Code"
+    }
+  ]
+}

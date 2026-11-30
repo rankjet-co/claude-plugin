@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rankjet": {
+      "type": "http",
+      "url": "https://app.rankjet.co/mcp"
+    }
+  }
+}

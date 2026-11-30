@@ -1,0 +1,14 @@
+{
+  "name": "rankjet",
+  "displayName": "RankJet",
+  "version": "1.0.0",
+  "description": "Connect Claude Code to your RankJet account: sites, keywords, content calendar, articles, performance and SEO Health.",
+  "author": {
+    "name": "RankJet",
+    "url": "https://rankjet.co"
+  },
+  "homepage": "https://rankjet.co",
+  "repository": "https://github.com/rankjet-co/claude-plugin",
+  "license": "MIT",
+  "keywords": ["seo", "content", "rankjet", "mcp"]
+}
