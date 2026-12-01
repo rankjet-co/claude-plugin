@@ -26,7 +26,7 @@ An article is written for a keyword that sits on a day of the calendar, so the p
 
 Read `allowances` in `get_site_overview` before any action that spends:
 
-- `articles.can_write_today` and `articles.can_write_more_this_month` say whether `write_article_now` can work. There is no article count: report yes or no and the `resets_on` date.
+- `articles.can_write_today` and `articles.can_write_more_this_month` say whether `write_article_now` can work. There is no article count: report yes or no. `resets_on` is when the monthly allowance resets. When only `can_write_today` is false, today's article is taken and writing opens again tomorrow, not on `resets_on`.
 - `keyword_lookups.remaining` of `limit` is what `add_keywords` and `expand_keywords` draw from. Each call that looks up search data uses one lookup. When the allowance is used up, `add_keywords` still adds the keywords, without search data, and says so in its `note`.
 
 Reads are free. Ask the owner before any action that spends or does work, unless they just asked for exactly that:
