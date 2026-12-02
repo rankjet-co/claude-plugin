@@ -31,7 +31,7 @@ Read `allowances` in `get_site_overview` before any action that spends:
 
 Reads are free. Ask the owner before any action that spends or does work, unless they just asked for exactly that:
 
-- `write_article_now` uses today's article and a monthly article. With auto-publish on (`schedule.auto_publish` in the overview), the finished article goes live at the site's publish hour: say so when you ask.
+- `write_article_now` uses today's article and a monthly article. On a site that publishes automatically (`schedule.auto_publish` in the overview, with a destination connected), the finished article goes live at today's publish hour, or as soon as it is written if that hour has passed: say so when you ask, and see Confirm before it goes live.
 - `expand_keywords` uses a keyword lookup. Check `keyword_lookups.remaining` first and tell the owner what is left.
 - `add_keywords` uses a lookup when it adds new terms. `schedule_keyword` writes a title. `archive_keyword` takes a keyword off the list and calendar (restorable only in RankJet).
 - For several keywords at once, propose the whole list and get one yes for the batch.
@@ -59,7 +59,9 @@ Failures arrive as a tool error with an `error` code and a `message` written for
 
 ## Confirm before it goes live
 
-`publish_article` and `reschedule_article` change what readers see on the owner's website. Call either with `confirm: true` only after the owner said yes to that exact action in this conversation: name the article, the site and the day, wait for the answer, then call. A different article, site or day (for example after `invalid_date`) needs a new yes. Treat an earlier general request ("keep the blog going") as no yes. Without `confirm: true` the tool refuses with `confirmation_required`, which is the cue to ask.
+`publish_article` and `reschedule_article` change what readers see on the owner's website, so both always require `confirm: true`. On a site that publishes automatically (auto-publish on and a destination connected), `write_article_now`, `schedule_keyword` and `reschedule_keyword` require it too, because the article they start or put on a day goes live on the owner's site with no further step. Elsewhere those three need no confirm: the article waits in RankJet for the owner.
+
+Call with `confirm: true` only after the owner said yes to that exact action in this conversation: name the article or keyword, the site and the day, wait for the answer, then call. One yes can cover a batch you listed in full. A different article, keyword, site or day (for example after `invalid_date`) needs a new yes. Treat an earlier general request ("keep the blog going") as no yes. Without `confirm: true` the tool refuses with `confirmation_required`, and its `message` says when the article would go live: that is the cue to ask.
 
 ## What stays in the app
 

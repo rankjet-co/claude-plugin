@@ -1,7 +1,7 @@
 {
   "name": "rankjet",
   "displayName": "RankJet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect Claude Code to your RankJet account: sites, keywords, content calendar, articles, performance and SEO Health.",
   "author": {
     "name": "RankJet",
